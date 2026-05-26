@@ -5,6 +5,7 @@ A structured backend system for managing financial records with role-based acces
 This project demonstrates backend architecture design, API development, data modeling, validation, and access control implementation for a finance dashboard scenario.
 
 ---
+PROJECT LIVE DEMO - https://multi-source-intelligence-dashboard-oazprj55z.vercel.app/
 
 # Project Objective
 
